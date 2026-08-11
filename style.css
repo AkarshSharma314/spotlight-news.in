@@ -26,8 +26,8 @@ nav{
 nav::before{
     content: "    ";
     position: absolute;
-    left: -50px;
-    width: 50px;
+    left: -30px;
+    width: 30px;
     bottom: -2px;
     border-bottom: #3b3b3b solid 2px;
     margin: 0;
@@ -37,8 +37,8 @@ nav::before{
 nav::after{
     content: " ";
     position: absolute;
-    right: -50px;
-    width: 50px;
+    right: -30px;
+    width: 30px;
     bottom: -2px;
     border-bottom: #3b3b3b solid 2px;
 }
@@ -84,8 +84,8 @@ h2{
 div#logo::before{
     content: "    ";
     position: absolute;
-    left: -50px;
-    width: 50px;
+    left: -30px;
+    width: 30px;
     bottom: -2px;
     border-bottom: #3b3b3b solid 2px;
     margin: 0;
@@ -95,8 +95,8 @@ div#logo::before{
 div#logo::after{
     content: " ";
     position: absolute;
-    right: -50px;
-    width: 50px;
+    right: -30px;
+    width: 30px;
     bottom: -2px;
     border-bottom: #3b3b3b solid 2px;
 }
@@ -105,21 +105,178 @@ div#logo::after{
 /* -------------------------------------------------------------- */
 
 header{
-    width: 100%;
     margin: 0 20px;
+    border-bottom: #3b3b3b solid 2px;
+    border-left: #3b3b3b solid 2px;
+    border-right: #3b3b3b solid 2px ;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
 }
 header ul{
     display: flex;
-    width: 100%;
     align-items: center;
-    margin: 0;
+    justify-content: end;
+    margin: 5px;
+    margin-top: 0;
+    padding: 0;
+    padding-top: 5px;
 }
 header ul li{
-    padding: 10px;
+    padding: 5px 10px;
     flex-wrap: nowrap;
-    border-bottom: #3b3b3b solid 2px;
-    border-right: #3b3b3b solid 2px;
+    /*border-right: #3b3b3b solid 2px; */
+    background-color: black;
+    border-radius: 10px;
+    margin: 0  5px;
 }
 header ul li:first-child{
-    border-left: #3b3b3b solid 2px;
+    margin-right: auto;
+    background-color: #cacbcf;
+}
+header ul li svg{
+    fill: #3b3b3b;
+}
+header ul li a{
+    color: #cacbcf;
+}
+
+
+/* --------------------------------------------------------- */
+
+
+div#article1{
+    border: #3b3b3b solid 2px;
+    margin: 50px 20px;
+    border-radius: 25px 25px 0 0;
+    position: relative;
+}
+#article1 h1{
+    text-align: center;
+    border-bottom: #3b3b3b solid 2px;
+    margin: 2px;
+    position: relative;
+}
+#content{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin: 0;
+}
+#article1 img{
+    width: 50vw;
+    padding: 5px 8px;
+    height: 100%;
+}
+#article1 h4{
+    margin: 0 20px;
+    margin-bottom: 10px;
+    text-align: end;
+}
+#article1 h1::before{
+    content: "    ";
+    position: absolute;
+    left: -30px;
+    width: 30px;
+    bottom: -2px;
+    border-bottom: #3b3b3b solid 2px;
+    margin: 0;
+    padding-bottom: 3px;
+}
+
+#article1 h1::after{
+    content: " ";
+    position: absolute;
+    right: -30px;
+    width: 30px;
+    bottom: -2px;
+    border-bottom: #3b3b3b solid 2px;
+}
+#article1::before{
+    content: "    ";
+    position: absolute;
+    left: -30px;
+    width: 30px;
+    bottom: -2px;
+    border-bottom: #3b3b3b solid 2px;
+    margin: 0;
+    padding-bottom: 3px;
+}
+
+#article1::after{
+    content: " ";
+    position: absolute;
+    right: -30px;
+    width: 30px;
+    bottom: -2px;
+    border-bottom: #3b3b3b solid 2px;
+}
+
+/* --------------------------- */
+
+div#article2{
+    border: #3b3b3b solid 2px;
+    margin: 50px 20px;
+    border-radius: 25px 25px 0 0;
+    position: relative;
+}
+#article2 h1{
+    text-align: center;
+    border-bottom: #3b3b3b solid 2px;
+    margin: 2px;
+    position: relative;
+}
+#content{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin: 0;
+}
+#content span{
+    padding: 0 5px;
+}
+#article2 img{
+    width: 50vw;
+    padding: 5px 8px;
+    height: 100%;
+}
+#article2 h4{
+    margin: 0 20px;
+    margin-bottom: 10px;
+    text-align: start;
+}
+#article2 h1::before{
+    content: "    ";
+    position: absolute;
+    left: -30px;
+    width: 30px;
+    bottom: -2px;
+    border-bottom: #3b3b3b solid 2px;
+    margin: 0;
+    padding-bottom: 3px;
+}
+
+#article2 h1::after{
+    content: " ";
+    position: absolute;
+    right: -30px;
+    width: 30px;
+    bottom: -2px;
+    border-bottom: #3b3b3b solid 2px;
+}
+#article2::before{
+    content: "    ";
+    position: absolute;
+    left: -50px;
+    width: 50px;
+    bottom: -2px;
+    border-bottom: #3b3b3b solid 2px;
+    margin: 0;
+    padding-bottom: 3px;
+}
+
+#article2::after{
+    content: " ";
+    position: absolute;
+    right: -30px;
+    width: 30px;
+    bottom: -2px;
+    border-bottom: #3b3b3b solid 2px;
 }
